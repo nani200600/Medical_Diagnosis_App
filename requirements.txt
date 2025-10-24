@@ -1,0 +1,11 @@
+fastai
+gradio
+fastai==2.7.12
+fastcore==1.5.30
+fasttransform==0.0.2
+gradio==5.49.1
+torch
+torchvision
+pandas
+scikit-learn
+numpy
